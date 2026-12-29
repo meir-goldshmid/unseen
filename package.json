@@ -1,0 +1,9 @@
+{
+  "name": "unseen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "start": "python -m http.server 8080"
+  }
+}
